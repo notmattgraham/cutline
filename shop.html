@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shop | Cut Line Customs</title>
+  <meta name="description" content="Shop laser-engraved products from Cut Line Customs: slate coasters, stemless wine glasses, leather keychains, metal business cards and more.">
+  <meta name="theme-color" content="#050a63">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto+Slab:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="shop">
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Cut Line Customs home">
+        <img src="assets/logo-mark.png" alt="" width="436" height="421">
+        <span class="brand-text"><b>CUT LINE</b><span>CUSTOMS</span></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="index.html#custom">Custom Orders</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="shop.html" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-count" hidden>0</span>
+        </a>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+          <span class="bars"><span class="bar"></span><span class="bar"></span><span class="bar"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="index.html">Home</a>
+    <a href="shop.html" aria-current="page">Shop</a>
+    <a href="index.html#custom">Custom Orders</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn btn-primary" href="contact.html">Start a custom order</a>
+  </nav>
+
+  <main>
+    <div class="page-head">
+      <div class="wrap">
+        <div class="eyebrow">Shop</div>
+        <h1>Laser-engraved goods</h1>
+        <p class="lead">Browse our collection of customized items and add a personal touch to your belongings, or find the perfect gift for someone special.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="wrap">
+        <div class="filters" role="toolbar" aria-label="Filter products">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" type="button" data-filter="bar" aria-pressed="false">Drinkware &amp; Bar</button>
+          <button class="chip" type="button" data-filter="accessories" aria-pressed="false">Accessories</button>
+          <button class="chip" type="button" data-filter="business" aria-pressed="false">Business</button>
+        </div>
+
+        <div class="grid">
+          <!-- Stemless Wine Glasses -->
+          <article class="card" data-cat="bar">
+            <div class="media"><img loading="lazy" src="assets/products/wine-glasses.jpg" alt="Laser-engraved stemless wine glass"><span class="tag">Glass</span></div>
+            <div class="body">
+              <h3>Stemless Wine Glasses</h3>
+              <div class="price">$20.00</div>
+              <p class="desc">Stemless wine glass with single or dual side engraving.</p>
+              <div class="options" role="group" aria-label="Engraving">
+                <button class="chip" type="button" aria-pressed="true" data-price="$20.00">One side</button>
+                <button class="chip" type="button" aria-pressed="false" data-price="$25.00">Both sides</button>
+              </div>
+              <div class="actions"><button class="btn btn-primary" type="button" data-add="Stemless Wine Glasses">Add to cart</button></div>
+            </div>
+          </article>
+
+          <!-- Custom Slate Coaster -->
+          <article class="card" data-cat="bar">
+            <div class="media"><img loading="lazy" src="assets/products/slate-coaster.jpg" alt="Custom engraved slate coaster"><span class="tag">Slate</span></div>
+            <div class="body">
+              <h3>Custom Slate Coaster</h3>
+              <div class="price">$15.00</div>
+              <p class="desc">Natural slate, engraved with your design.</p>
+              <div class="options" role="group" aria-label="Shape">
+                <button class="chip" type="button" aria-pressed="true">Round</button>
+                <button class="chip" type="button" aria-pressed="false">Square</button>
+              </div>
+              <div class="actions"><button class="btn btn-primary" type="button" data-add="Custom Slate Coaster">Add to cart</button></div>
+            </div>
+          </article>
+
+          <!-- Leatherette Bottle Opener -->
+          <article class="card" data-cat="bar accessories">
+            <div class="media"><img loading="lazy" src="assets/products/bottle-opener.jpg" alt="Leatherette bottle opener"><span class="tag">Leatherette</span></div>
+            <div class="body">
+              <h3>Leatherette Bottle Opener</h3>
+              <div class="price">$10.00</div>
+              <p class="desc">A personalized opener for the bar or keyring.</p>
+              <div class="actions"><button class="btn btn-primary" type="button" data-add="Leatherette Bottle Opener">Add to cart</button></div>
+            </div>
+          </article>
+
+          <!-- Leather Keychain -->
+          <article class="card" data-cat="accessories">
+            <div class="media"><img loading="lazy" src="assets/products/keychain.jpg" alt="Engraved leather keychain"><span class="tag">Leather</span></div>
+            <div class="body">
+              <h3>Leather Keychain</h3>
+              <div class="price">$6.00</div>
+              <p class="desc">Genuine leather, engraved with initials, a name or a logo.</p>
+              <div class="options" role="group" aria-label="Color">
+                <button class="chip" type="button" aria-pressed="true">Red Brown</button>
+              </div>
+              <div class="actions"><button class="btn btn-primary" type="button" data-add="Leather Keychain">Add to cart</button></div>
+            </div>
+          </article>
+
+          <!-- Metal Business Cards -->
+          <article class="card" data-cat="business">
+            <div class="media"><img loading="lazy" src="assets/products/business-cards.jpg" alt="Engraved metal business cards"><span class="tag">Metal</span></div>
+            <div class="body">
+              <h3>Metal Business Cards</h3>
+              <div class="price">$1.50</div>
+              <p class="desc">Make a first impression that lasts. Priced per card.</p>
+              <div class="options" role="group" aria-label="Engraving">
+                <button class="chip" type="button" aria-pressed="true" data-price="$1.50">One side</button>
+                <button class="chip" type="button" aria-pressed="false" data-price="$2.00">Both sides</button>
+              </div>
+              <div class="actions"><button class="btn btn-primary" type="button" data-add="Metal Business Cards">Add to cart</button></div>
+            </div>
+          </article>
+
+          <!-- Laserable Paper Stock -->
+          <article class="card" data-cat="business">
+            <div class="media"><img loading="lazy" src="assets/products/paper-stock.jpg" alt="Laserable paper stock"><span class="tag">Paper</span></div>
+            <div class="body">
+              <h3>Laserable Paper Stock</h3>
+              <div class="price">$5.00</div>
+              <p class="desc">Paper stock made for crisp laser engraving.</p>
+              <div class="actions"><button class="btn btn-primary" type="button" data-add="Laserable Paper Stock">Add to cart</button></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta">
+      <div class="wrap">
+        <div class="cta-box">
+          <h2>Don't see what you need?</h2>
+          <p>We do custom work too. Send us your idea and we'll find the right piece for it.</p>
+          <div class="btn-row" style="justify-content:center">
+            <a class="btn btn-white" href="contact.html">Request a custom order</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo-white.png" alt="Cut Line Customs" width="717" height="684">
+          <p>Custom laser engraving, based in Amesbury, Massachusetts.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="index.html#custom">Custom Orders</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>Amesbury, MA</li>
+            <li><a href="contact.html">Send us a message</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Cut Line Customs</span>
+        <span>Crafted with precision.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

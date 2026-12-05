@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cut Line Customs | Laser Engraving in Amesbury, MA</title>
+  <meta name="description" content="Custom laser engraving in Amesbury, Massachusetts. Personalized slate coasters, wine glasses, leather goods, metal business cards and more.">
+  <meta name="theme-color" content="#050a63">
+  <link rel="icon" href="assets/favicon.png">
+  <!-- Intro gate: play the laser intro only on the first homepage visit of a session (or with ?intro) -->
+  <script>
+    (function (d) {
+      try {
+        var force = /[?&]intro\b/.test(location.search);
+        var seen = sessionStorage.getItem('clc-intro-seen');
+        var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (force || (!seen && !reduce)) d.classList.add('intro');
+      } catch (e) {}
+    })(document.documentElement);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto+Slab:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Laser-engraving intro -->
+  <div id="intro" aria-hidden="true">
+    <canvas></canvas>
+    <button class="skip" type="button">Skip</button>
+    <div class="intro-status"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Cut Line Customs home">
+        <img src="assets/logo-mark.png" alt="" width="436" height="421">
+        <span class="brand-text"><b>CUT LINE</b><span>CUSTOMS</span></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="index.html#custom">Custom Orders</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="shop.html" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-count" hidden>0</span>
+        </a>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+          <span class="bars"><span class="bar"></span><span class="bar"></span><span class="bar"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="index.html#custom">Custom Orders</a>
+    <a href="contact.html">Contact</a>
+    <a class="btn btn-primary" href="contact.html">Start a custom order</a>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow rise">Laser engraving · Amesbury, MA</div>
+          <h1 class="rise d1">Crafted with <span class="accent">precision.</span></h1>
+          <p class="lead rise d2">Personalized, laser-engraved pieces made just for you. We bring your ideas to life, one precise cut at a time, with quality products and service you can count on.</p>
+          <div class="btn-row rise d3">
+            <a class="btn btn-primary" href="shop.html">
+              Shop products
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-outline" href="contact.html">Start a custom order</a>
+          </div>
+          <div class="hero-meta rise d4">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Made to order</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Your design or ours</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Locally made</span>
+          </div>
+        </div>
+        <div class="hero-art rise d2">
+          <div class="photo p1"><img src="assets/products/wine-glasses.jpg" alt="Laser-engraved stemless wine glass"></div>
+          <div class="photo p2"><img src="assets/products/slate-coaster.jpg" alt="Custom engraved slate coaster"></div>
+          <div class="slash" aria-hidden="true"></div>
+          <div class="badge"><b>From $1.50</b>Personalized pieces</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Materials strip -->
+    <div class="materials" aria-label="Materials we engrave">
+      <ul>
+        <li>Slate</li><li>Glass</li><li>Leather</li><li>Metal</li><li>Leatherette</li><li>Paper</li>
+      </ul>
+    </div>
+
+    <!-- Featured products -->
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Shop</div>
+            <h2>Popular pieces</h2>
+          </div>
+          <a class="link-arrow" href="shop.html">View all products →</a>
+        </div>
+        <div class="grid four">
+          <a class="card" href="shop.html">
+            <div class="media"><img loading="lazy" src="assets/products/wine-glasses-2.jpg" alt="Stemless wine glasses"><span class="tag">Glass</span></div>
+            <div class="body"><h3>Stemless Wine Glasses</h3><div class="price">$20.00</div></div>
+          </a>
+          <a class="card" href="shop.html">
+            <div class="media"><img loading="lazy" src="assets/products/slate-coaster-2.jpg" alt="Custom slate coaster"><span class="tag">Slate</span></div>
+            <div class="body"><h3>Custom Slate Coaster</h3><div class="price">$15.00</div></div>
+          </a>
+          <a class="card" href="shop.html">
+            <div class="media"><img loading="lazy" src="assets/products/business-cards.jpg" alt="Metal business cards"><span class="tag">Metal</span></div>
+            <div class="body"><h3>Metal Business Cards</h3><div class="price">$1.50</div></div>
+          </a>
+          <a class="card" href="shop.html">
+            <div class="media"><img loading="lazy" src="assets/products/keychain.jpg" alt="Leather keychain"><span class="tag">Leather</span></div>
+            <div class="body"><h3>Leather Keychain</h3><div class="price">$6.00</div></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom orders -->
+    <section class="custom cut" id="custom">
+      <div class="wrap custom-grid">
+        <div>
+          <div class="eyebrow">Custom creations</div>
+          <h2>Design your own masterpiece.</h2>
+          <p class="lead">Have something specific in mind? A logo, a name, a date, a hand-drawn sketch? Send it over and we'll engrave it onto the piece of your choice. Great for personalized gifts, home decor and branded pieces for your business.</p>
+          <div class="btn-row" style="margin-top:24px">
+            <a class="btn btn-primary" href="contact.html">Let's get started</a>
+          </div>
+        </div>
+        <ol class="steps">
+          <li><div><h3>Pick your piece</h3><p>Choose from slate, glass, leather, metal and more, or ask about something you already own.</p></div></li>
+          <li><div><h3>Share your design</h3><p>Upload artwork or tell us your idea. We'll set it up and send a proof for approval.</p></div></li>
+          <li><div><h3>We engrave it</h3><p>Your design is laser engraved with clean, permanent detail that's built to last.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="quote">
+      <div class="wrap">
+        <blockquote>
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>“The engraving was flawless. It made the perfect personalized gift, and I'd recommend Cut Line Customs to anyone who cares about quality.”</p>
+          <cite>Emily T.</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="cta">
+      <div class="wrap">
+        <div class="cta-box">
+          <h2>Let's make something that lasts.</h2>
+          <p>Tell us what you'd like engraved and we'll take it from there.</p>
+          <div class="btn-row" style="justify-content:center">
+            <a class="btn btn-white" href="contact.html">Start a custom order</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo-white.png" alt="Cut Line Customs" width="717" height="684">
+          <p>Custom laser engraving, based in Amesbury, Massachusetts.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="index.html#custom">Custom Orders</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>Amesbury, MA</li>
+            <li><a href="contact.html">Send us a message</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Cut Line Customs</span>
+        <span>Crafted with precision.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/logo-mask.js"></script>
+  <script src="js/intro.js"></script>
+</body>
+</html>
